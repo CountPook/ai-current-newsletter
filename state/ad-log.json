@@ -21,6 +21,25 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "post_id": "post_45478541-5a13-4b59-bb14-9338fe700709",
+      "title": "SenseTime Open-Sources a Sim-to-Real Robot Model, Huawei Takes Its AI Chips to South Korea, and Canada's Compute Fund Hits C$1B",
+      "graded_post": {
+        "note": "Most recent PUBLISHED post graded in Step 1 (no issue has been sent since 2026-08-17; daily drafts are created but not scheduled).",
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "published_at": "2026-08-17",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"}
+      },
+      "ads": [],
+      "ads_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 0,
+        "reason": "Ad-network acceptance cap. Direct sponsorships (waiting): 0. Only 3 un-expired accepted opportunities existed (Atlassian a6bcce1c, ChatFeatured 67a1a75a, Wispr Flow 6b47143e) and all three are already placed in the unsent 2026-11-27 draft. Attempts to place fresh available_offers (Sprinto, Tabs, Remote.com; send_by 2026-12-04) were rejected with 'can not accept any more opportunities' — the publication cannot accept new opportunities while the Nov-27 batch remains in flight in an unsent draft. Did not force expired/low-value ads. Draft published with 0 ads."
+      }
     }
   ],
   "ads": [
