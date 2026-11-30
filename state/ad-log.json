@@ -21,11 +21,31 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "post_id": "post_c3ad706a-e59a-4ca1-8ace-4e1b917f236d",
+      "title": "DeepSeek Open-Sources a Self-Checking Math Model, AWS re:Invent Opens on AI Agents, and the US Weighs Tighter Chip Curbs",
+      "graded_post": {
+        "note": "Most recent PUBLISHED post is post_3869bf49 (2026-08-17). No issue has actually been sent since then; daily drafts (through 2026-11-29) were created but never scheduled/sent.",
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+        "orders_since_last_run": 0
+      },
+      "ads": [
+        {"advertiser": "Atlassian", "opportunity_id": "2f91eab8-5296-4d06-9559-998b70f5e667", "offer_id": 203553386, "headline": "State of Product reveals what AI still hasn't solved", "slot": "top (after intro)", "cpc_cents": 375, "send_by": "2026-12-05T05:57:43Z"},
+        {"advertiser": "Sprinto", "opportunity_id": "620e7fcd-c59f-4a4d-90fa-d857bd14d30f", "offer_id": 203553375, "headline": "Option B Text - Only", "slot": "near end (before sign-off)", "cpc_cents": 300, "send_by": "2026-12-05T05:58:12Z"}
+      ],
+      "ad_shortfall": {"target_slots": 3, "filled": 2, "reason": "Ad-network acceptance cap: only 2 new opportunities could be accepted today. The only other date-valid accepted opportunities (Atlassian/ChatFeatured/Wispr Flow, send_by 2026-12-02) are already placed in other existing drafts; all remaining accepted inventory has send_by in August 2026 (expired for a 2026-11-30 send). Gladly.ai (375cpc) and Wispr Flow were attempted but failed ('Advertisement can't be blank' / 'can not accept any more opportunities'). Did not force an expired/low-value ad or tamper with other drafts."}
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-11-30", "advertiser": "Atlassian", "opportunity_id": "2f91eab8-5296-4d06-9559-998b70f5e667", "slot_position": 1, "cpc_cents": 375},
+    {"date": "2026-11-30", "advertiser": "Sprinto", "opportunity_id": "620e7fcd-c59f-4a4d-90fa-d857bd14d30f", "slot_position": 2, "cpc_cents": 300}
   ]
 }
