@@ -21,11 +21,32 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "post_id": "post_29163e63-a8f4-4494-8a7b-332025820f22",
+      "title": "Amazon Launches Ergo Open-Weights Model, Nvidia Unveils a Certified Robot Chip, and Google Doubles Gemini Argon API Prices",
+      "graded_prior_post": {
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "scheduled_at": "2026-08-17",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+        "orders_since_last_run": 0,
+        "note": "This is the most recent PUBLISHED post. The routine had not run since 2026-08-17; the daily drafts from Oct 31 to Dec 1 were created but never published/sent."
+      },
+      "ads": [
+        {"advertiser": "beehiiv", "offer_id": "205500740", "opportunity_id": "26b948bb-6104-49d9-a141-5dd596a6fdf0", "headline": "One platform. Infinite ways to build.", "slot": "top (after intro) / primary", "cpc_cents": 350, "send_by": "2026-12-07T05:55:40Z"},
+        {"advertiser": "Sprinto", "offer_id": "205500729", "opportunity_id": "43659ba5-c1b3-42b5-a7b2-4c9565f1bc51", "headline": "Option B Text - Only", "slot": "bottom (before sign-off) / secondary", "cpc_cents": 300, "send_by": "2026-12-07T05:56:21Z"}
+      ],
+      "shortfall": "AD_SLOTS=3 requested (1 top + 2 bottom), but the ad network allows only 2 placements per post on this plan (one 'primary' slot + one 'secondary' slot). Both slots filled with the two highest-value available CPC offers; no third slot exists. Direct sponsorship agreements (status=waiting) = 0."
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-12-02", "advertiser": "beehiiv", "opportunity_id": "26b948bb-6104-49d9-a141-5dd596a6fdf0", "slot_position": 1, "slot": "primary", "cpc_cents": 350},
+    {"date": "2026-12-02", "advertiser": "Sprinto", "opportunity_id": "43659ba5-c1b3-42b5-a7b2-4c9565f1bc51", "slot_position": 2, "slot": "secondary", "cpc_cents": 300}
   ]
 }
