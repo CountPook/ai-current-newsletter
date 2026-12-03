@@ -21,11 +21,40 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "post_id": "post_7b43e3c4-7aa1-4d93-ad39-da20fc393569",
+      "title": "OpenAI Eyes Its Own AI Chips, Microsoft and Adani Plan a Giant India Data Center, and Kernel Raises $60M",
+      "yesterday_performance": {
+        "note": "No post has actually been PUBLISHED/SENT since 2026-08-17. The daily routine keeps creating drafts (117 drafts total) but the human Schedule/Send step has not happened. Graded the most recent published issue instead.",
+        "last_published_post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "last_published_title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "last_published_date": "2026-08-17",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+        "orders_since_last_run": 0
+      },
+      "target_send_timestamp_utc": "2026-12-03T15:00:00Z",
+      "ad_slots_configured": 3,
+      "ads": [
+        {"advertiser": "Atlassian", "opportunity_id": "516a1dc4-f9dd-4499-924c-523c423b5dcf", "offer_id": "206467967", "headline": "State of Product reveals what AI still hasn't solved", "slot": "top (after intro)", "kind": "primary", "payout_model": "cpc", "cpc_cents": 375, "send_by": "2026-12-08T05:56:31Z"}
+      ],
+      "ad_shortfall": {
+        "slots_filled": 1,
+        "slots_unfilled": 2,
+        "intended_bottom_ads": [
+          {"advertiser": "Amberrole", "offer_id": "206467970", "cpc_cents": 375},
+          {"advertiser": "beehiiv", "offer_id": "206467964", "cpc_cents": 350}
+        ],
+        "reason": "beehiiv ad-network returned 'can not accept any more opportunities' after the first placement. The publication's outstanding accepted ad opportunities are maxed out — they are tied up across ~100+ unsent daily drafts. Only one new offer could be accepted this run. No valid (send_by after target) accepted-but-unplaced opportunity existed to fill the rest without editing other drafts."
+      }
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-12-03", "advertiser": "Atlassian", "opportunity_id": "516a1dc4-f9dd-4499-924c-523c423b5dcf", "slot_position": 1, "cpc_cents": 375}
   ]
 }
