@@ -17,15 +17,39 @@
       "post_id": "post_f369f88d-1251-4d37-bb43-8ca6fc6629ee",
       "title": "SpaceX to Buy Cursor for $60B, DeepSeek Raises $7.4B, OpenAI Ships LifeSciBench",
       "ads": [
-        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "headline": "Learn how to code faster with AI in 5 mins a day", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
+        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot": "top (after intro)", "cpc_cents": 150},
+        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot": "mid (between sections)", "cpc_cents": 150},
+        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot": "near end (before sign-off)", "cpc_cents": 131}
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "post_id": "post_583e635e-29b3-4ff3-a925-22516b36c1a3",
+      "title": "Tech Giants Back Post-Quantum Encryption, AI Labs Push for Limits, and DeepSeek Weighs Closing Its Models",
+      "graded_post": {
+        "note": "Newest PUBLISHED post graded (publishing has lapsed; most recent send was 2026-08-17). Daily drafts have been created but not scheduled/sent.",
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "published_date": "2026-08-17",
+        "emails_sent": 10, "delivered": 10, "delivery_rate": 100.0,
+        "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0,
+        "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1
+      },
+      "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+      "orders_since_last_run": 0,
+      "ads": [],
+      "ad_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 0,
+        "reason": "No direct sponsorship agreements (status=waiting: 0). list_ad_offers returned 15 valid offers (all send_by 2026-12-09, none expired for the 2026-12-04T15:00:00Z target send), but every attempt to place one failed with 'can not accept any more opportunities' (ad-network acceptance cap reached). The only already-accepted opportunities valid for today's send (516a1dc4 Jira, 26b948bb beehiiv, 43659ba5 Sprinto, 620e7fcd Sprinto, 2f91eab8 Jira) are each already placed in the Nov 30 / Dec 2 / Dec 3 unsent drafts, so none are free to reuse. Root cause: daily drafts have not been scheduled/sent since 2026-08-17, so accepted ad opportunities are piling up and saturating the account's acceptance cap. Ran 0 ads rather than force-placing invalid ones.",
+        "top_offers_available_but_unplaceable": [
+          {"advertiser": "Gladly.ai", "offer_id": 207648628, "cpc_cents": 375},
+          {"advertiser": "beehiiv", "offer_id": 207648623, "cpc_cents": 350},
+          {"advertiser": "Wispr Flow", "offer_id": 207648622, "cpc_cents": 300},
+          {"advertiser": "Remote.com", "offer_id": 207648621, "cpc_cents": 225},
+          {"advertiser": "Lovable", "offer_id": 207648624, "cpc_cents": 225}
+        ]
+      }
     }
   ],
-  "ads": [
-    {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
-  ]
+  "ads": []
 }
