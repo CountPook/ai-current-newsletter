@@ -21,11 +21,32 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "post_id": "post_70a7bafd-a677-49a0-ace6-c337a73052ac",
+      "title": "Nvidia Unveils Its Nemotron 4 Open Models, Anthropic Heads for the Nasdaq-100, and Microsoft Offers 60,000 Buyouts",
+      "graded_published_post": {
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "sent": "2026-08-17",
+        "note": "Newest PUBLISHED post. No issue has been published since 2026-08-17; daily drafts (through 2026-12-04) are piling up unpublished.",
+        "emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1
+      },
+      "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+      "orders_since_last_run": 0,
+      "ads": [],
+      "ad_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 0,
+        "reason": "No direct sponsorships (list_sponsorship_agreement_items waiting=0). All three non-expired accepted ad opportunities were already placed in other unpublished drafts: Jira Product Discovery 375c (516a1dc4), beehiiv 350c (26b948bb), Sprinto 300c (43659ba5). The two Dec-5 opps (Sprinto 620e7fcd, Jira 2f91eab8) expired at 05:58/05:57 UTC, before the 15:00 UTC target send. Attempting to place fresh unclaimed offers (Gladly.ai 208840863 375c, beehiiv 208840858 350c, Wispr Flow 208840853 300c) failed: the account returned 'can not accept any more opportunities'. Draft shipped ad-free rather than forcing expired/low-value ads. Fix: publishing/clearing the backlog of old drafts frees their opportunities, or accept offers manually in the beehiiv dashboard."
+      }
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-12-05", "advertiser": null, "opportunity_id": null, "slot_position": null, "cpc_cents": null, "note": "0 of 3 slots filled - no placeable opportunities (see runs[].ad_shortfall)."}
   ]
 }
