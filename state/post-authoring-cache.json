@@ -1,20 +1,26 @@
 {
-  "cached_at": "2026-06-18",
+  "cached_at": "2026-12-06",
   "publication_id": "pub_0d0a1cec-09d3-47fe-8b91-d7b7ad38c0ff",
   "note": "Cached canonical HTML contract essentials from learn_post_authoring. Reuse across daily runs.",
   "theme_defaults": {
     "paragraph": {"font_family": "inter", "font_size": "16px", "color": "#374151"},
     "h2": {"font_family": "instrument sans", "font_size": "20px", "font_weight": "700", "color": "#111827"},
-    "link_color": "#0C4A6E"
+    "link_color_theme": "#0C4A6E",
+    "link_color_used_on_dark_bg": "#8AB4F8"
   },
   "established_template": {
-    "description": "AI Current dark theme. Each block wrapped in a node-section div with data-background-color #222222 and data-color #FFFFFF, padding 20. Cover image is a 16:9 imageBlock figure with 30px rounded corners. Story sections use h2 headings (Models & Research, Industry & Business). Sign-off + Share button at the end. Sponsor slots use advertisementOpportunity nodes labeled 'A word from our sponsor' only when offers/agreements exist.",
-    "section_attrs": "data-background-color=#222222 data-color=#FFFFFF data-padding-*=20 data-type=section class=node-section",
-    "cover_image_radius": 30
+    "description": "AI Current dark theme. Each block wrapped in a node-section div with data-background-color #222222 and data-color #FFFFFF, padding 20. Cover image is a 16:9 imageBlock figure with 30px rounded corners. Inline section images also use 30px radius. Story sections use h2 headings (e.g. Security & Policy, Models & Research, Industry & Business) followed by <strong>Headline.</strong> body, with source links at the end in parentheses. Intro paragraph section at top; sign-off paragraph + 'Share AI Current' referral button at the end.",
+    "section_attrs": "data-background-color=#222222 data-color=#FFFFFF data-padding-*=20 data-type=section class=node-section (include referral + show-to-* defaults)",
+    "cover_image_radius": 30,
+    "link_markup": "<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"link\" href=\"URL\" style=\"color: #8AB4F8;\">Source</a>",
+    "button_markup": "<div><a data-alignment=\"center\" data-custom-background-color=\"#222222\" data-custom-text-color=\"#FFFFFF\" data-full-width=\"true\" href=\"{{rp_referral_hub_url}}\" data-size=\"normal\" data-type=\"button\">Share AI Current</a></div>",
+    "template_newsletter_post_id": "post_c0cde14a-1804-4b10-8615-2f17a1a9507a"
   },
   "key_merge_tags": ["{{rp_referral_hub_url}}", "{{unsubscribe_url}}", "{{subscriber_preferences_url}}", "{{publication_name}}", "{{current_date_full}}"],
+  "recipients": {"note": "No paid tiers (list_tiers=0). Set recipients web+email to tier_ids:[free] to match prior issues.", "web": {"tier_ids": ["free"]}, "email": {"tier_ids": ["free"]}},
   "ad_nodes": {
-    "ad_network_offer": "<div class=\"node-advertisementOpportunity\" data-id=\"<offer_or_opportunity_id>\"></div>",
-    "direct_sponsorship": "<div class=\"node-sponsorship\" data-agreement-item-id=\"<uuid>\"></div>"
+    "ad_network_offer": "<div class=\"node-advertisementOpportunity\" data-id=\"<offer_or_opportunity_id>\" data-advertisement-kind=\"primary|secondary\"></div>",
+    "direct_sponsorship": "<div class=\"node-sponsorship\" data-agreement-item-id=\"<uuid>\"></div>",
+    "ad_placement_gotchas": "Only ONE 'primary' ad slot per post; additional ads must be 'secondary'. Accepting fresh offers from list_ad_offers is capped at ~2 new acceptances per run ('can not accept any more opportunities'). Already-accepted opportunities can only live in one post each (reused daily drafts block them). Place ads one at a time via edit_post_content AFTER creating the content-only draft, so an ad failure doesn't lose the issue."
   }
 }

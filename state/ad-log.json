@@ -21,11 +21,37 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "post_id": "post_1b623c12-7e69-4ae1-839f-53881620f638",
+      "title": "Agentic AI Is Tied to CIA and FBI Breaches, Google Opens MedGemma 2, and Cognition Raises $3B at $78B",
+      "yesterday_grade": {
+        "note": "No post was published yesterday (2026-12-05); a draft was created but not scheduled. Newest PUBLISHED post is post_3869bf49 from 2026-08-17. Daily drafts have accumulated (120 total) but nothing has been scheduled/sent since Aug 17.",
+        "graded_post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "graded_post_title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "graded_post_date": "2026-08-17",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "open_rate": 0, "click_rate": 0, "earnings": "$0.00"},
+        "orders_since_last_run": 0
+      },
+      "ads": [
+        {"advertiser": "Jira Product Discovery", "opportunity_id": "4d1aa67b-6b93-4510-8fe3-a61811303057", "offer_id": 209546245, "headline": "State of Product reveals what AI still hasn't solved", "slot": "top (after intro)", "kind": "primary", "cpc_cents": 375, "send_by": "2026-12-11T05:56:22Z"},
+        {"advertiser": "beehiiv", "opportunity_id": "94d586eb-ab62-4bf7-a3b6-ce3fee27accd", "offer_id": 209546241, "headline": "Start 2027 on a platform you own.", "slot": "bottom (before sign-off)", "kind": "secondary", "cpc_cents": 350, "send_by": "2026-12-11T05:56:37Z"}
+      ],
+      "ad_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 2,
+        "unfilled": 1,
+        "reason": "beehiiv ad network capped new opportunity acceptances at 2 per run ('can not accept any more opportunities' on the 3rd). The next-best candidate (Sprinto, 300 CPC, offer 209546238) could not be placed. All other accepted opportunities with future send_by dates (Jira 516a1dc4, beehiiv 26b948bb, Sprinto 43659ba5) were already placed in other daily drafts; the rest were expired (send_by before the 2026-12-06T15:00Z target send). No direct sponsorship agreements were waiting."
+      }
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-12-06", "advertiser": "Jira Product Discovery", "opportunity_id": "4d1aa67b-6b93-4510-8fe3-a61811303057", "slot_position": 1, "cpc_cents": 375},
+    {"date": "2026-12-06", "advertiser": "beehiiv", "opportunity_id": "94d586eb-ab62-4bf7-a3b6-ce3fee27accd", "slot_position": 2, "cpc_cents": 350}
   ]
 }
