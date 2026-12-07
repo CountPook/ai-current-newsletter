@@ -21,6 +21,15 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "post_id": "post_2852008d-8cd7-4f83-bd60-e1289424c17c",
+      "title": "OpenAI and Anthropic Flag Internet Encryption Risks, Amazon and Alibaba Open New AI Models, and Baseten Raises $3B at a $30B Valuation",
+      "target_send": "2026-12-07T15:00:00Z (7:00 AM America/Los_Angeles)",
+      "yesterday_grade": "No post was actually published yesterday (Dec 6) or on any recent day. The most recent PUBLISHED post is 2026-08-17; the Dec 6 draft (post_1b623c12) and ~120 other daily drafts were created but never scheduled/sent, so get_post_stats has nothing to grade. Publication last_7d: 10 active subscribers, 0 opens, 0 clicks, 0 new, 0 churned, $0.00 earnings. list_orders: 0.",
+      "ads": [],
+      "ads_shortfall": "0 of 3 slots filled. Direct sponsorships (list_sponsorship_agreement_items, waiting): 0. Fresh ad-network offers (list_ad_offers): 15 available, all valid (send_by 2026-12-12), but embedding one requires ACCEPTING it and the account is at its acceptance cap ('can not accept any more opportunities'). Already-accepted, non-expired opportunities (Jira 4d1aa67b & 516a1dc4, beehiiv 94d586eb) are all already placed in prior unsent drafts (Dec 3/Dec 6) and cannot be reused. All other accepted opportunities expired (send_by at/before the 2026-12-07T15:00Z target). Per Step 3d, ran 0 ads rather than force an expired/low-value placement. Root cause: the backlog of unsent daily drafts holds the accepted ad inventory and the ad-network acceptance cap is exhausted."
     }
   ],
   "ads": [
