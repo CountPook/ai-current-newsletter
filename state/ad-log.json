@@ -17,15 +17,38 @@
       "post_id": "post_f369f88d-1251-4d37-bb43-8ca6fc6629ee",
       "title": "SpaceX to Buy Cursor for $60B, DeepSeek Raises $7.4B, OpenAI Ships LifeSciBench",
       "ads": [
-        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "headline": "Learn how to code faster with AI in 5 mins a day", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
+        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "post_id": "post_93b20501-f112-4cac-94ed-8d2129320e1b",
+      "title": "AWS Puts Claude in Private Data Centers, the EU Targets 'Escaped' AI Agents, and Nvidia Builds a Server Rack for Orbit",
+      "latest_published_graded": {
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "published": "2026-08-17",
+        "emails_sent": 10, "delivered": 10, "delivery_rate": 100.0,
+        "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0,
+        "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1,
+        "note": "Most recent PUBLISHED post is Aug 17. Daily drafts continue (newest Dec 7) but none published since mid-August."
+      },
+      "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+      "ads": [],
+      "ad_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 0,
+        "reason": "No placeable, in-window, unused ad inventory. (a) 0 direct sponsorship agreements waiting. (b) Fresh list_ad_offers (beehiiv 350c, Wispr Flow 300c, Sprinto 300c, send_by 2026-12-13) could NOT be accepted: API returns 'can not accept any more opportunities' — the publication's ad-network accept quota is maxed by a backlog of ~67 already-accepted-but-never-sent opportunities from prior unsent drafts. (c) Among already-accepted opportunities, only two are non-expired for a 2026-12-08 15:00Z send (Jira Product Discovery 4d1aa67b @375c and beehiiv 94d586eb @350c, both send_by 2026-12-11), and BOTH are already placed in other drafts ('already placed in another post'). All other accepted opportunities are expired (send_by Aug/Jul/Jun). Per Step 3d, did not force an expired/low-value ad.",
+        "action_needed": "Owner should clear/place the ~67-opportunity ad backlog in the beehiiv dashboard so new high-value offers can be accepted; and/or free the two Dec-11 opportunities from unsent drafts."
+      }
     }
   ],
   "ads": [
     {"date": "2026-06-18", "advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot_position": 1, "cpc_cents": 150},
     {"date": "2026-06-18", "advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot_position": 2, "cpc_cents": 150},
-    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131}
+    {"date": "2026-06-18", "advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot_position": 3, "cpc_cents": 131},
+    {"date": "2026-12-08", "advertiser": null, "opportunity_id": null, "slot_position": null, "cpc_cents": null, "note": "0 ads placed — see runs[].ad_shortfall for 2026-12-08"}
   ]
 }

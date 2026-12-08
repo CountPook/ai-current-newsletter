@@ -1,20 +1,24 @@
 {
-  "cached_at": "2026-06-18",
+  "cached_at": "2026-12-08",
   "publication_id": "pub_0d0a1cec-09d3-47fe-8b91-d7b7ad38c0ff",
   "note": "Cached canonical HTML contract essentials from learn_post_authoring. Reuse across daily runs.",
   "theme_defaults": {
     "paragraph": {"font_family": "inter", "font_size": "16px", "color": "#374151"},
     "h2": {"font_family": "instrument sans", "font_size": "20px", "font_weight": "700", "color": "#111827"},
-    "link_color": "#0C4A6E"
+    "link_color_inline": "#8AB4F8"
   },
   "established_template": {
-    "description": "AI Current dark theme. Each block wrapped in a node-section div with data-background-color #222222 and data-color #FFFFFF, padding 20. Cover image is a 16:9 imageBlock figure with 30px rounded corners. Story sections use h2 headings (Models & Research, Industry & Business). Sign-off + Share button at the end. Sponsor slots use advertisementOpportunity nodes labeled 'A word from our sponsor' only when offers/agreements exist.",
-    "section_attrs": "data-background-color=#222222 data-color=#FFFFFF data-padding-*=20 data-type=section class=node-section",
-    "cover_image_radius": 30
+    "description": "AI Current dark theme. Mirrors the 'Template Newsletter' draft (post_c0cde14a) and recent daily issues (e.g. Dec 7 draft post_2852008d). Each block wrapped in a node-section div with data-background-color #222222; text sections also carry data-color #FFFFFF, image sections omit data-color. Padding 20 on all sides. Cover image is a 16:9 imageBlock figure with 30px rounded corners. Story sections use h2 headings (e.g. Models & Research, Industry & Business, Infrastructure, Policy & Regulation, Security & Policy). Each story = bold lead sentence + 2-4 neutral sentences + inline source links (style color #8AB4F8). Inline section images (16:9, 30px radius) placed between sections. Sign-off paragraph + full-width 'Share AI Current' button (href {{rp_referral_hub_url}}) at the end.",
+    "section_attrs_text": "data-background-color=#222222 data-color=#FFFFFF data-padding-*=20 data-type=section class=node-section (+ full border/margin/referral/show flags)",
+    "section_attrs_image": "same as text but NO data-color",
+    "cover_image_radius": 30,
+    "link_inline_style": "<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"link\" href=\"URL\" style=\"color: #8AB4F8;\">Source</a>"
   },
   "key_merge_tags": ["{{rp_referral_hub_url}}", "{{unsubscribe_url}}", "{{subscriber_preferences_url}}", "{{publication_name}}", "{{current_date_full}}"],
   "ad_nodes": {
-    "ad_network_offer": "<div class=\"node-advertisementOpportunity\" data-id=\"<offer_or_opportunity_id>\"></div>",
-    "direct_sponsorship": "<div class=\"node-sponsorship\" data-agreement-item-id=\"<uuid>\"></div>"
-  }
+    "ad_network_offer_or_opportunity": "<div class=\"node-advertisementOpportunity\" data-id=\"<offer_or_opportunity_id>\"></div>",
+    "direct_sponsorship": "<div class=\"node-sponsorship\" data-agreement-item-id=\"<uuid>\"></div>",
+    "notes": "Omit data-advertisement-kind to let the server pick a creative (explicit 'primary' was rejected on 2026-12-08). Placing a fresh list_ad_offers item requires ACCEPTING it; if the publication has too many accepted-but-unsent opportunities the accept fails with 'can not accept any more opportunities'. An already-accepted opportunity can only be embedded in ONE post ('already placed in another post' otherwise)."
+  },
+  "recipients_used": {"web": {"tier_ids": ["free"]}, "email": {"tier_ids": ["free"]}, "note": "Publication has no paid tier; free == all. Matches prior sends."}
 }
