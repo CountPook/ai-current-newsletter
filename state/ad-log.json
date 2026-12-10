@@ -17,10 +17,20 @@
       "post_id": "post_f369f88d-1251-4d37-bb43-8ca6fc6629ee",
       "title": "SpaceX to Buy Cursor for $60B, DeepSeek Raises $7.4B, OpenAI Ships LifeSciBench",
       "ads": [
-        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "headline": "Learn how to code faster with AI in 5 mins a day", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
+        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "post_id": "post_c64cb4cc-571f-479a-8805-364730fdd291",
+      "title": "Google Ships Nano Banana 3 With Object-Level Editing, Reflection AI Pretrains an 839B Open Model, and Congress Moves to Curb Nvidia's China Chip Sales",
+      "grading_note": "No issue has been SENT since 2026-08-17 (post_3869bf49, Alibaba Qwen3.8-27B issue). That latest sent post: 10 emails, 20% open rate (2 unique), 0 clicks, 0 unsubs, 1 web view. get_publication_stats (last 7d): 10 active subscribers, 0 new, 0 churned, $0.00 earnings. list_orders since 2026-06-18: 0. Daily drafts have been created through 2026-12-09 but never scheduled/sent.",
+      "ads_target": 3,
+      "ads_placed": 0,
+      "ads": [],
+      "shortfall_reason": "0 of 3 ad slots filled. Direct sponsorships (list_sponsorship_agreement_items status=waiting): 0. Fresh ad-network offers exist (Wispr Flow 300cpc, Tabs 262cpc, Remote.com/Lovable/Kalshi 225cpc, etc., all send_by >= 2026-12-14, none expired for a 2026-12-10T15:00Z send), but placing any fresh offer is rejected with 'can not accept any more opportunities' — the ad-network acceptance cap is maxed out. All valid already-accepted opportunities (Jira 08584a5d 375cpc, beehiiv 94d586eb 350cpc, Sprinto 8f91d633 300cpc, Wispr Flow 2c9624eb 300cpc, Jira 4d1aa67b 375cpc) are 'already placed in another post' (the Dec 6 and Dec 9 drafts) and cannot be reused. Root cause: ~124 daily drafts have piled up unsent, each holding accepted ad opportunities, exhausting the publication's ability to accept new offers. Did not force expired/low-value ads (Step 3d) or mutate other days' drafts (removing an ad there cancels the opportunity rather than freeing it)."
     }
   ],
   "ads": [
