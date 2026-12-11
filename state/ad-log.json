@@ -21,6 +21,30 @@
         {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
         {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "post_id": "post_aeb51a67-0d4e-4faa-8056-75364aa0f686",
+      "title": "Google Ships Real-Time Speech AI, Meta Cuts Muse Ember Pricing, and the DOJ Charges an AI-Chip Smuggling Ring",
+      "grading_reference": {
+        "note": "No issue was sent yesterday (daily runs have been drafting only; nothing published since 2026-08-17). Graded the most recent PUBLISHED post for reference.",
+        "graded_post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "graded_post_title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "graded_post_sent_at": "2026-08-17",
+        "stats": {"emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1},
+        "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"}
+      },
+      "ads": [],
+      "ad_shortfall": {
+        "slots_target": 3,
+        "slots_filled": 0,
+        "reason": "Step 3a sponsorship agreements (waiting) = 0. Step 3b list_ad_offers returned 16 valid offers (all send_by Dec 15-16, none expired for the 2026-12-11T15:00Z target send), but placing any new offer failed with 'can not accept any more opportunities' (account ad-network open-opportunity cap). The only valid future-dated accepted opportunities (Jira 08584a5d $3.75, Wispr Flow 2c9624eb $3.00, Sprinto 8f91d633 $3.00, all send_by 2026-12-14) are already placed in the 2026-12-09 draft and cannot be reused. All other accepted opportunities are expired (Jun-Aug send_by) or past the target send (beehiiv 94d586eb / Jira 4d1aa67b send_by 2026-12-11T05:56Z). Did not force expired/low-value ads or strip ads from other drafts.",
+        "candidates_if_capacity_freed": [
+          {"advertiser": "beehiiv", "offer_id": 215589334, "cpc_cents": 350, "send_by": "2026-12-16T05:42:56Z"},
+          {"advertiser": "Tabs", "offer_id": 215589333, "cpc_cents": 262, "send_by": "2026-12-16T05:42:56Z"},
+          {"advertiser": "Mindstream", "offer_id": 215589325, "cpc_cents": 225, "send_by": "2026-12-16T05:42:56Z"}
+        ]
+      }
     }
   ],
   "ads": [
