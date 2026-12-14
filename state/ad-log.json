@@ -17,10 +17,29 @@
       "post_id": "post_f369f88d-1251-4d37-bb43-8ca6fc6629ee",
       "title": "SpaceX to Buy Cursor for $60B, DeepSeek Raises $7.4B, OpenAI Ships LifeSciBench",
       "ads": [
-        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "headline": "Learn how to code faster with AI in 5 mins a day", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "headline": "Find your balance this spring (free gummies!)", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
-        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "headline": "The free newsletter making HR less lonely", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
+        {"advertiser": "The Code", "opportunity_id": "a4f77cf0-600f-4181-81ed-4783d6775a05", "slot": "top (after intro)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "Lazarus", "opportunity_id": "0cdac272-ad12-4fed-ae22-fc409999188b", "slot": "mid (between sections)", "cpc_cents": 150, "send_by": "2026-06-22T02:03:54Z"},
+        {"advertiser": "I Hate It Here", "opportunity_id": "eed626e8-a099-4f07-89f5-1ed29f8a1e87", "slot": "near end (before sign-off)", "cpc_cents": 131, "send_by": "2026-06-22T10:08:42Z"}
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "post_id": "post_7960b377-11e9-4598-ba7c-ea59a3a404aa",
+      "title": "Cloudflare Open-Sources Clef 2, Hitachi and Sakana AI Target Critical-Infrastructure Security, and Canva Ships a Single Design Agent",
+      "grading_of_last_published": {
+        "post_id": "post_3869bf49-38fe-4670-ba34-ac72b0c07f3f",
+        "title": "Alibaba Open-Sources Qwen3.8-27B, Google Ships a Cheaper Gemini 3.7 Flash, and ChatGPT Ads Come to Europe",
+        "published_at": "2026-08-17",
+        "note": "Most recent PUBLISHED issue. No post was published yesterday (Dec 13) — daily drafts have been created but not scheduled/sent since Aug 17.",
+        "emails_sent": 10, "delivered": 10, "delivery_rate": 100.0, "open_rate": 20.0, "unique_opens": 2, "click_rate": 0.0, "unique_clicks": 0, "unsubscribe_rate": 0.0, "unsubscribes": 0, "spam_reports": 0, "web_views": 1
+      },
+      "publication_7d": {"active_subscribers": 10, "new_subscribers": 0, "churned": 0, "net": 0, "earnings": "$0.00"},
+      "orders_since_last_run": 0,
+      "ads": [],
+      "ads_shortfall": {
+        "slots_target": 3, "slots_filled": 0,
+        "reason": "No direct sponsorships (waiting=0). list_ad_offers returned 15 unexpired offers (send_by 2026-12-19, Kalshi 2026-12-15), but placing any new offer failed with 'can not accept any more opportunities' (ad-network acceptance cap). The only two already-accepted, unexpired opportunities (beehiiv 350c / ee778c09, HubSpot for Startups 281c / 50b9dc96, both send_by 2026-12-17) are already placed in other unsent drafts and were rejected ('already placed in another post'). Net: 0 ads placed. Likely root cause: daily drafts accumulate unsent since Aug 17, consuming accepted ad opportunities and exhausting the acceptance budget."
+      }
     }
   ],
   "ads": [
